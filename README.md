@@ -1,45 +1,49 @@
-## FRACTOL
-  
-* *Fractol is a fractal generator*
-* *Project of the graphic branch of the school 42*
+# Fract'ol
 
-## Built With
+Interactive fractal explorer written in **C** with **MiniLibX**, rendered with a **multithreaded** thread pool.
+Project of the graphics branch at 42 School.
 
-C language
-MLX lib
-Multithreading
+## Fractals
 
-## Return Value
- 
-* Do not return value
-* Display an interactive fractal
- 
-## Compiling
- 
-* Git clone https://github.com/jsauron/fractol.git
-* `make`
+- Mandelbrot
+- Julia
+- Buddhabrot
+
+## Installation
+
+```sh
+git clone https://github.com/jsauron/Fractol.git
+cd Fractol
+make
+```
 
 ## Usage
 
-`./fdf <julia> || <mandelbrot> || <buddha>`
+```sh
+./fractol julia
+./fractol mandelbrot
+./fractol buddha
+```
 
-## How to use it
+## Controls
 
-* Help `h`
-* Move `^` `v` `<` `>`
-* Zoom `+` `-` `PAD` `Mouse`
-* Rotation `x` `y` `z`
-* color `shift`
-* Quit `ESC` 
-* Stop rotation z `space`
+| Key | Action |
+|---|---|
+| `h` | Help |
+| Arrow keys | Move |
+| `+` / `-`, numpad, mouse wheel | Zoom |
+| `x` `y` `z` | Rotate |
+| `Space` | Stop the z rotation |
+| `Shift` | Change colors |
+| `Esc` | Quit |
 
-## Exemples
-![MENDEL](https://i.imgur.com/8HfAS2X.png)
-![MENDEL2](https://i.imgur.com/dvLl5CA.png)
-![BUDDHA](https://i.imgur.com/wFaslc3.png)
-![JULIA](https://i.imgur.com/dk3GQvQ.png)
+## Screenshots
 
+![Mandelbrot](https://i.imgur.com/8HfAS2X.png)
+![Mandelbrot 2](https://i.imgur.com/dvLl5CA.png)
+![Buddhabrot](https://i.imgur.com/wFaslc3.png)
+![Julia](https://i.imgur.com/dk3GQvQ.png)
 
-## Author
+## License
 
-**©Jeanne Sauron**
+[MIT](LICENSE) · [Jeanne Sauron](https://github.com/jsauron)
